@@ -1,4 +1,4 @@
-## Hey, soy Enso 👋
+## Hey, soc l'Enso 👋
 
 Tècnic en sistemes microinformàtics amb formació recent en desenvolupament web fullstack. Combino coneixements en hardware, software i programació, amb una gran capacitat d’aprenentatge i motivació per iniciar-me en l’entorn tecnològic. Em caracteritzo per la meticulositat, el compromís amb els projectes i la facilitat per treballar en equip.
 ________________________________________
