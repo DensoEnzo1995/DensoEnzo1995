@@ -9,7 +9,7 @@ ________________________________________
 #### •	Sistemes operatius: Windows i Linux (nivell avançat)
 #### •	Ofimàtica: Paquet Office (nivell mig) i ACTIC nivell mig
 #### •	Maquinari: Muntatge, reparació, clonatge i formateig de discs
-#### •	Eines de testing i depuració: introducció a QA i proves de software
+#### •	Eines de testing i depuració: QA i proves de software
 ________________________________________
 ### 📫 Com contactar-me
 
